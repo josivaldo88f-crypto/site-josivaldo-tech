@@ -12,6 +12,7 @@ Uso:
 import html
 import json
 import os
+from urllib.parse import urlparse
 import re
 import shutil
 import sys
@@ -88,9 +89,32 @@ def e(texto):
     return html.escape(str(texto), quote=True)
 
 
+# Preenchido por main() a partir de base_url: o pedaço de caminho em que o site
+# é servido, quando ele não fica na raiz do domínio. No GitHub Pages de um
+# repositório comum o endereço é usuario.github.io/NOME-DO-REPO, e aí todo link
+# que começa com / precisa desse prefixo, senão aponta para fora do site.
+PREFIXO = ""
+
+
+def aplicar_prefixo(html):
+    """Põe o prefixo em todo href/src que começa com / (links internos).
+
+    Endereços absolutos (https://...) e âncoras (#) não são tocados, e o
+    canonical continua saindo com o domínio inteiro, sem prefixo dobrado.
+    """
+    if not PREFIXO:
+        return html
+    for atributo in ("href", "src"):
+        html = re.sub(r'%s="/(?!/)' % atributo,
+                      '%s="%s/' % (atributo, PREFIXO), html)
+    return html
+
+
 def escrever(caminho_relativo, conteudo):
     destino = os.path.join(DIST, caminho_relativo)
     os.makedirs(os.path.dirname(destino), exist_ok=True)
+    if caminho_relativo.endswith(".html"):
+        conteudo = aplicar_prefixo(conteudo)
     with open(destino, "w", encoding="utf-8") as f:
         f.write(conteudo)
     return destino
@@ -884,6 +908,9 @@ def main():
     os.makedirs(DIST, exist_ok=True)
 
     por_hub = {}
+    global PREFIXO
+    PREFIXO = urlparse(site["base_url"]).path.rstrip("/")
+
     for h in site["hubs"]:
         por_hub[h["slug"]] = gerar_hub(site, h, posts, textos_hub)
     for p in posts:
