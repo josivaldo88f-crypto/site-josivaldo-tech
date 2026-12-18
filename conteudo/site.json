@@ -1,0 +1,41 @@
+{
+  "nome": "Josivaldo Tech",
+  "titulo_home": "Josivaldo Tech — tutoriais de celular, internet e apps explicados passo a passo",
+  "descricao_home": "Tutoriais em texto e vídeo de Starlink, TikTok, TV, Play Store e compras online. O passo a passo escrito dos vídeos do canal Josivaldo Tech, direto ao ponto.",
+  "base_url": "",
+  "canal_url": "https://www.youtube.com/@josivaldotech",
+  "canal_handle": "@josivaldotech",
+  "autor": "Josivaldo",
+  "idioma": "pt-BR",
+  "link_indicacao_starlink": "https://starlink.com/?referral=RC-1785963-18123-69&app_source=share",
+  "hubs": [
+    {
+      "slug": "starlink",
+      "nome": "Starlink",
+      "titulo": "Starlink no Brasil: todos os tutoriais passo a passo",
+      "descricao": "Como comprar, pagar pelo Pix, mudar de plano, pausar, cancelar e configurar o Wi-Fi da Starlink. Tutoriais em texto com o vídeo de cada passo a passo.",
+      "resumo": "Comprar, pagar, mudar de plano, pausar, cancelar e configurar o Wi-Fi."
+    },
+    {
+      "slug": "tiktok",
+      "nome": "TikTok",
+      "titulo": "TikTok e TikTok Lite: código de convite, saque no Pix e pontos",
+      "descricao": "Onde fica o código de convite do TikTok, como colocar o código no TikTok Lite e como sacar o dinheiro pelo Pix. Tutoriais em texto, passo a passo.",
+      "resumo": "Código de convite, saque pelo Pix e troca de pontos."
+    },
+    {
+      "slug": "tutoriais",
+      "nome": "Tutoriais",
+      "titulo": "Tutoriais de celular e TV: espelhar tela, Play Store e mais",
+      "descricao": "Como espelhar a tela do celular na TV, baixar a Play Store em celular que não tem e usar o celular como controle remoto. Passo a passo em texto.",
+      "resumo": "Celular, TV, Play Store e os aplicativos do dia a dia."
+    },
+    {
+      "slug": "compras",
+      "nome": "Compras online",
+      "titulo": "Compras online: Temu, Mercado Pago e o que é golpe",
+      "descricao": "Como comprar com segurança na Temu e no Mercado Livre, o que é promoção de verdade e o que é golpe, e como cancelar boleto do Mercado Pago.",
+      "resumo": "Temu, Mercado Pago e como não cair em golpe."
+    }
+  ]
+}

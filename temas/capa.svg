@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Josivaldo Tech — tutoriais passo a passo">
+  <rect width="1200" height="630" fill="#16181d"/>
+  <rect x="64" y="64" width="1072" height="502" rx="24" fill="#1b1e24" stroke="#343a44" stroke-width="2"/>
+  <rect x="470" y="196" width="260" height="180" rx="28" fill="#b8220f"/>
+  <path d="M570 252 l72 34 -72 34 Z" fill="#ffffff"/>
+  <text x="600" y="452" fill="#eceef2" font-family="system-ui, sans-serif" font-size="58" font-weight="700" text-anchor="middle">Josivaldo Tech</text>
+  <text x="600" y="506" fill="#b3b9c4" font-family="system-ui, sans-serif" font-size="30" text-anchor="middle">Tutoriais passo a passo, em texto e em vídeo</text>
+</svg>

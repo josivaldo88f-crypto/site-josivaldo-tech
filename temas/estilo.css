@@ -1,0 +1,386 @@
+/* Josivaldo Tech — estilo do site. Mobile primeiro, sem framework. */
+
+:root {
+  --fundo: #ffffff;
+  --fundo-suave: #f4f5f7;
+  --fundo-cartao: #ffffff;
+  --texto: #16181d;
+  --texto-suave: #4c5159;
+  --borda: #d8dbe0;
+  --link: #0b4fa8;
+  --link-hover: #073574;
+  --destaque: #b8220f;
+  --aviso-fundo: #fff6e5;
+  --aviso-borda: #c67b00;
+  --aviso-texto: #4a3100;
+  --largura: 44rem;
+  --raio: 10px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fundo: #121418;
+    --fundo-suave: #1b1e24;
+    --fundo-cartao: #1b1e24;
+    --texto: #eceef2;
+    --texto-suave: #b3b9c4;
+    --borda: #343a44;
+    --link: #8fc0ff;
+    --link-hover: #bcd9ff;
+    --destaque: #ff8a72;
+    --aviso-fundo: #2e2416;
+    --aviso-borda: #d79a2b;
+    --aviso-texto: #f3e3c4;
+  }
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--fundo);
+  color: var(--texto);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+img { max-width: 100%; height: auto; display: block; }
+
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+a:hover { color: var(--link-hover); }
+
+:focus-visible {
+  outline: 3px solid var(--destaque);
+  outline-offset: 2px;
+  border-radius: 3px;
+}
+
+.pular {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: var(--fundo);
+  color: var(--texto);
+  padding: 0.75rem 1rem;
+  z-index: 10;
+}
+.pular:focus { left: 0; }
+
+.faixa {
+  width: 100%;
+  max-width: var(--largura);
+  margin: 0 auto;
+  padding: 0 1.1rem;
+}
+
+/* ---------------------------------------------------------------- topo */
+
+.topo {
+  border-bottom: 1px solid var(--borda);
+  background: var(--fundo);
+  position: sticky;
+  top: 0;
+  z-index: 5;
+}
+
+.topo .faixa {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem 1rem;
+  padding-top: 0.7rem;
+  padding-bottom: 0.7rem;
+}
+
+.marca {
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: var(--texto);
+  text-decoration: none;
+  letter-spacing: -0.01em;
+}
+.marca:hover { color: var(--link); }
+
+.topo nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.9rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: 0.95rem;
+}
+
+.topo nav a { color: var(--texto-suave); text-decoration: none; }
+.topo nav a:hover { color: var(--link); text-decoration: underline; }
+
+/* -------------------------------------------------------------- conteúdo */
+
+main {
+  width: 100%;
+  max-width: var(--largura);
+  margin: 0 auto;
+  padding: 1.5rem 1.1rem 3rem;
+}
+
+h1 {
+  font-size: 1.65rem;
+  line-height: 1.25;
+  letter-spacing: -0.015em;
+  margin: 0.2rem 0 0.6rem;
+}
+
+h2 {
+  font-size: 1.3rem;
+  line-height: 1.3;
+  margin: 2.2rem 0 0.7rem;
+  letter-spacing: -0.01em;
+}
+
+h3 {
+  font-size: 1.08rem;
+  line-height: 1.35;
+  margin: 1.5rem 0 0.4rem;
+}
+
+p { margin: 0 0 1rem; }
+
+ol, ul { padding-left: 1.4rem; }
+li { margin-bottom: 0.6rem; }
+
+.post ol { counter-reset: none; }
+
+.post ol li::marker { font-weight: 700; color: var(--texto-suave); }
+
+code {
+  background: var(--fundo-suave);
+  border: 1px solid var(--borda);
+  border-radius: 4px;
+  padding: 0.05em 0.35em;
+  font-size: 0.9em;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+.miudo { font-size: 0.9rem; color: var(--texto-suave); }
+
+/* ------------------------------------------------------------- trilha */
+
+.trilha { font-size: 0.88rem; margin-bottom: 0.6rem; }
+.trilha ol {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  margin: 0;
+  padding: 0;
+  color: var(--texto-suave);
+}
+.trilha li { margin: 0; }
+.trilha li + li::before { content: "› "; color: var(--texto-suave); }
+.trilha [aria-current="page"] { color: var(--texto-suave); }
+
+/* ---------------------------------------------------------- post / meta */
+
+.post__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  font-size: 0.9rem;
+  color: var(--texto-suave);
+  margin-bottom: 1.2rem;
+}
+
+/* ------------------------------------------------------- vídeo (fachada) */
+
+.video { margin: 1.4rem 0 1.6rem; }
+
+.video__abrir {
+  display: block;
+  position: relative;
+  width: 100%;
+  padding: 0;
+  border: 1px solid var(--borda);
+  border-radius: var(--raio);
+  overflow: hidden;
+  background: #000;
+  cursor: pointer;
+  aspect-ratio: 16 / 9;
+}
+
+.video__abrir img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.88;
+  transition: opacity 0.15s ease;
+}
+.video__abrir:hover img { opacity: 1; }
+
+.video__play {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 68px;
+  height: 48px;
+  border-radius: 12px;
+  background: rgba(16, 16, 16, 0.82);
+  border: 2px solid rgba(255, 255, 255, 0.85);
+}
+.video__play::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 9px 0 9px 15px;
+  border-color: transparent transparent transparent #fff;
+}
+.video__abrir:hover .video__play { background: #b8220f; }
+
+.video__rotulo {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.video figcaption {
+  font-size: 0.85rem;
+  color: var(--texto-suave);
+  margin-top: 0.45rem;
+}
+
+.video iframe {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 1px solid var(--borda);
+  border-radius: var(--raio);
+  display: block;
+}
+
+/* --------------------------------------------------------------- aviso */
+
+.aviso {
+  background: var(--aviso-fundo);
+  border: 1px solid var(--aviso-borda);
+  border-left-width: 4px;
+  border-radius: var(--raio);
+  padding: 0.85rem 1rem;
+  margin: 1.3rem 0;
+  color: var(--aviso-texto);
+}
+.aviso p:last-child { margin-bottom: 0; }
+.aviso a { color: inherit; }
+
+/* ------------------------------------------------------------- cartões */
+
+.cartoes {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 1.1rem;
+}
+
+.cartao {
+  display: grid;
+  grid-template-columns: 112px 1fr;
+  gap: 0.85rem;
+  align-items: start;
+  margin: 0;
+  padding-bottom: 1.1rem;
+  border-bottom: 1px solid var(--borda);
+}
+.cartao:last-child { border-bottom: 0; padding-bottom: 0; }
+
+.cartao__capa img {
+  border-radius: 6px;
+  border: 1px solid var(--borda);
+  width: 100%;
+}
+
+.cartao__texto h3 { margin: 0 0 0.25rem; font-size: 1rem; line-height: 1.35; }
+.cartao__texto h3 a { text-decoration: none; }
+.cartao__texto h3 a:hover { text-decoration: underline; }
+.cartao__texto p { margin: 0; font-size: 0.92rem; color: var(--texto-suave); }
+
+@media (min-width: 34rem) {
+  .cartao { grid-template-columns: 160px 1fr; }
+}
+
+/* ---------------------------------------------------------------- temas */
+
+.temas {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 0.9rem;
+}
+
+.temas li {
+  margin: 0;
+  padding: 0.9rem 1rem;
+  background: var(--fundo-cartao);
+  border: 1px solid var(--borda);
+  border-radius: var(--raio);
+}
+.temas h3 { margin: 0 0 0.2rem; font-size: 1.05rem; }
+.temas h3 a { text-decoration: none; }
+.temas h3 a:hover { text-decoration: underline; }
+.temas p { margin: 0 0 0.15rem; font-size: 0.93rem; color: var(--texto-suave); }
+
+@media (min-width: 40rem) {
+  .temas { grid-template-columns: 1fr 1fr; }
+}
+
+/* --------------------------------------------------- relacionados / canal */
+
+.relacionados, .canal {
+  margin: 2.2rem 0 0;
+  padding: 1rem 1.1rem;
+  background: var(--fundo-suave);
+  border: 1px solid var(--borda);
+  border-radius: var(--raio);
+}
+
+.relacionados h2, .canal h2 { margin: 0 0 0.6rem; font-size: 1.1rem; }
+.relacionados ul { margin: 0; padding-left: 1.2rem; }
+.relacionados li { margin-bottom: 0.4rem; }
+.canal p:last-child { margin-bottom: 0; }
+
+.voltar { margin-top: 1.6rem; font-size: 0.95rem; }
+
+/* ----------------------------------------------------------------- capa */
+
+.capa { margin-bottom: 1.8rem; }
+.capa h1 { font-size: 1.75rem; }
+.capa__texto { font-size: 1.08rem; color: var(--texto-suave); }
+
+.hub__topo h1 { margin-bottom: 0.8rem; }
+
+/* --------------------------------------------------------------- rodapé */
+
+.rodape {
+  border-top: 1px solid var(--borda);
+  background: var(--fundo-suave);
+  padding: 1.6rem 0 2.2rem;
+  font-size: 0.93rem;
+  color: var(--texto-suave);
+}
+.rodape p { margin: 0 0 0.45rem; }
+.rodape p:last-child { margin-bottom: 0; }
+
+@media (min-width: 48rem) {
+  h1 { font-size: 2rem; }
+  .capa h1 { font-size: 2.1rem; }
+  body { font-size: 1.09rem; }
+}
