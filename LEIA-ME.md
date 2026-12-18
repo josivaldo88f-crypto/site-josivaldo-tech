@@ -5,7 +5,7 @@ Um post por vídeo, com o vídeo incorporado e o tutorial em texto.
 
 Não usa npm, não usa framework, não instala nada. É só Python 3 com a
 biblioteca padrão. Você edita arquivos de texto, roda um comando e a pasta
-`dist/` sai pronta para subir em qualquer hospedagem grátis.
+`docs/` sai pronta para subir em qualquer hospedagem grátis.
 
 ---
 
@@ -17,7 +17,7 @@ Abra o terminal nesta pasta e rode:
 python3 gerar.py
 ```
 
-Ele apaga a pasta `dist/` e escreve tudo de novo. No fim aparece um resumo:
+Ele apaga a pasta `docs/` e escreve tudo de novo. No fim aparece um resumo:
 quantos posts saíram, quantos em cada tema e quantos endereços foram para o
 `sitemap.xml`.
 
@@ -34,12 +34,12 @@ Depois abra **http://localhost:8000** no navegador. Para parar, aperte
 
 ## 2. Como publicar
 
-O que vai para o ar é **só o conteúdo da pasta `dist/`**. Nada mais.
+O que vai para o ar é **só o conteúdo da pasta `docs/`**. Nada mais.
 
 ### Netlify (o mais fácil — arrastar e soltar)
 
 1. Entre em [app.netlify.com/drop](https://app.netlify.com/drop).
-2. Arraste a pasta `dist` para dentro da página.
+2. Arraste a pasta `docs` para dentro da página.
 3. Pronto, o site está no ar com um endereço provisório. Depois dá para ligar
    um domínio próprio em **Domain settings**.
 
@@ -49,12 +49,12 @@ Nas próximas vezes é o mesmo arrastar: o site antigo é substituído.
 
 1. Entre no painel da Cloudflare, em **Workers & Pages › Create › Pages ›
    Upload assets**.
-2. Dê um nome ao projeto e envie a pasta `dist`.
+2. Dê um nome ao projeto e envie a pasta `docs`.
 
 ### GitHub Pages
 
-1. Crie um repositório e jogue **o conteúdo de dentro de `dist/`** na raiz
-   dele (não a pasta `dist` em si).
+1. Crie um repositório e jogue **o conteúdo de dentro de `docs/`** na raiz
+   dele (não a pasta `docs` em si).
 2. No repositório, vá em **Settings › Pages** e aponte para a branch `main`,
    pasta `/ (root)`.
 
@@ -85,7 +85,7 @@ Netlify (`algumacoisa.netlify.app`), o do GitHub Pages
    ```
 
 2. Rode `python3 gerar.py` de novo.
-3. Publique o `dist/` outra vez.
+3. Publique o `docs/` outra vez.
 
 Agora o `sitemap.xml` é gerado, o `robots.txt` aponta para ele e os canonicals
 viram absolutos. **Nunca coloque aí um endereço que não é o seu**: é esse valor
@@ -274,10 +274,10 @@ temas/
   video.js            faz o vídeo carregar só depois do clique
   favicon.svg         o ícone da aba
   capa.svg            a imagem que aparece quando alguém compartilha
-dist/                 a saída. É isso que vai pro ar
+docs/                 a saída. É isso que vai pro ar
 ```
 
-A pasta `dist/` é apagada e refeita toda vez que você roda o gerador.
+A pasta `docs/` é apagada e refeita toda vez que você roda o gerador.
 **Nunca edite nada dentro dela** — a próxima geração joga fora.
 
 ---

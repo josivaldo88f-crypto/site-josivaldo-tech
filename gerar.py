@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Gerador do site do Josivaldo Tech.
 
-Lê os arquivos de `conteudo/` e escreve o site pronto em `dist/`.
+Lê os arquivos de `conteudo/` e escreve o site pronto em `docs/`.
 Só usa a biblioteca padrão do Python 3. Não instala nada.
 
 Uso:
@@ -21,7 +21,7 @@ from datetime import datetime, timezone
 RAIZ = os.path.dirname(os.path.abspath(__file__))
 CONTEUDO = os.path.join(RAIZ, "conteudo")
 TEMAS = os.path.join(RAIZ, "temas")
-DIST = os.path.join(RAIZ, "dist")
+DIST = os.path.join(RAIZ, "docs")
 
 
 # ---------------------------------------------------------------- utilidades
@@ -894,7 +894,7 @@ def main():
     quantas_urls = gerar_sitemap(site, posts)
     copiar_estaticos()
 
-    print("Site gerado em dist/")
+    print("Site gerado em docs/")
     print("  %d posts" % len(posts))
     for h in site["hubs"]:
         print("    %-10s %d post(s)" % (h["slug"], len(por_hub[h["slug"]])))
