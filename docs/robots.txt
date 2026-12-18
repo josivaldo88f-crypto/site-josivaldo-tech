@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://josivaldo88f-crypto.github.io/site-josivaldo-tech/sitemap.xml
+Sitemap: https://josivaldotech.com/sitemap.xml

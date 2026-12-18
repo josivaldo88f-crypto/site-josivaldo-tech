@@ -887,6 +887,20 @@ def gerar_sitemap(site, posts):
     return len(urls)
 
 
+def gerar_arquivos_do_pages(site):
+    """Escreve os dois arquivos que o GitHub Pages precisa dentro de docs/.
+
+    Ficam aqui, e não só no repositório, para que apagar docs/ e gerar de novo
+    não derrube o domínio próprio nem reative o Jekyll.
+    """
+    dominio = urlparse(site["base_url"]).hostname or ""
+    # o CNAME só vale para domínio próprio: no endereço do próprio GitHub, não
+    if dominio and not dominio.endswith(".github.io"):
+        escrever("CNAME", dominio + "\n")
+    # diz ao Pages para servir os arquivos como estão, sem passar pelo Jekyll
+    escrever(".nojekyll", "")
+
+
 def copiar_estaticos():
     for nome in ("estilo.css", "video.js", "favicon.svg", "capa.svg"):
         origem = os.path.join(TEMAS, nome)
@@ -919,6 +933,7 @@ def main():
     gerar_sobre(site, posts)
     gerar_404(site)
     quantas_urls = gerar_sitemap(site, posts)
+    gerar_arquivos_do_pages(site)
     copiar_estaticos()
 
     print("Site gerado em docs/")
