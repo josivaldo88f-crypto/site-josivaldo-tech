@@ -10,7 +10,7 @@ publicado: 2020-06-25
 duracao_segundos: 314
 descricao_meta: Transferência do Mercado Pago para Caixa, Nubank ou qualquer banco, para a sua conta ou de outra pessoa: os dados que você precisa e quanto tempo leva para cair.
 resumo: Em Tirar dinheiro, escolha a opção para outro banco e preencha titular, CPF, banco, agência e conta. Em horário comercial, cai em até uma hora.
-relacionados: [como-usar-o-emprestimo-do-mercado-pago, como-gerar-boleto-no-mercado-pago, como-cancelar-boleto-do-mercado-pago-corretamente]
+relacionados: [como-cancelar-transferencia-do-mercado-pago, como-usar-o-pix-do-mercado-pago, como-usar-o-emprestimo-do-mercado-pago]
 fonte: legendas automáticas de 2 vídeos do canal (para outra conta e para conta Caixa)
 ---
 
@@ -79,6 +79,9 @@ código na lista do Mercado Pago. No vídeo, o código mostrado para o Nubank é
 - **Fora do horário** (o vídeo foi gravado às 18h29): a transferência fica para o
   **próximo dia útil**.
 - Com a conta verificada, no teste da Caixa, o dinheiro **caiu na hora**.
+
+Se a transferência ficou agendada e você quer desfazer, veja
+[como cancelar transferência do Mercado Pago](/tutoriais/como-cancelar-transferencia-do-mercado-pago/).
 
 Na época, o Mercado Pago dava **25 transferências gratuitas por mês**.
 
