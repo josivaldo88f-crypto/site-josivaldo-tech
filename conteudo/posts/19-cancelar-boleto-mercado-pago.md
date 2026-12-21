@@ -18,7 +18,7 @@ atividades** no Mercado Pago, toca **no próprio boleto** que gerou e usa a opç
 **Cancelar boleto**. O detalhe que mais importa vem antes disso: **se o boleto já
 foi pago, cancelar não adianta** — o dinheiro entra na sua conta do mesmo jeito.
 
-> **Vídeo de outubro de 2020.** É o tutorial mais antigo do site e o aplicativo do
+> **Vídeo de outubro de 2020.** O aplicativo do
 > Mercado Pago mudou bastante desde então: nomes de menu, ícones e a organização
 > da tela estão diferentes hoje. A lógica continua a mesma — o boleto é cancelado
 > de dentro do histórico de atividades, abrindo o próprio boleto — mas trate os
