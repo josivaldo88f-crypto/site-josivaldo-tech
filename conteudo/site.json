@@ -36,6 +36,13 @@
       "titulo": "Compras online: Temu, Mercado Pago e o que é golpe",
       "descricao": "Como comprar com segurança na Temu e no Mercado Livre, o que é promoção de verdade e o que é golpe, e como cancelar boleto do Mercado Pago.",
       "resumo": "Temu, Mercado Pago e como não cair em golpe."
+    },
+    {
+      "slug": "apps",
+      "nome": "Apps que pagam?",
+      "titulo": "Apps que pagam no Pix: testes reais de saque",
+      "descricao": "Testes na prática de aplicativos que prometem dinheiro no Pix: o saque teste, a meta de saque real e o veredito se o app paga mesmo ou é perda de tempo.",
+      "resumo": "Testes de saque no Pix: o que paga e o que é perda de tempo."
     }
   ]
 }
