@@ -22,3 +22,6 @@ Num teste real do canal, foram **R$ 162,10 gastos para receber dois itens
   confiável?*.
 - **A promoção vale a pena?** A conta do que foi gasto para receber o "grátis"
   está em *9 itens grátis da Temu é verdade ou golpe?*.
+- **Onde está meu pedido?** Como achar o código de rastreio no Mercado Livre e
+  acompanhar a entrega pelos Correios ou pela transportadora está em *Como rastrear
+  compra no Mercado Livre*.

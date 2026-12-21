@@ -1,6 +1,6 @@
 Espelhar a tela do celular na TV, usar o celular como controle remoto, instalar a
-Play Store em aparelho que veio sem ela, gerar e cancelar boleto, transferir e usar
-o empréstimo do Mercado Pago: são tutoriais que
+Play Store em aparelho que veio sem ela, gerar boleto no Mercado Pago, no PicPay e
+no Nubank, transferir e usar o empréstimo do Mercado Pago: são tutoriais que
 valem o mesmo hoje e daqui a dois anos, porque o aparelho na casa das pessoas não
 muda todo mês.
 
