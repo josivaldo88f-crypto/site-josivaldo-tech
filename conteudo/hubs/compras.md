@@ -16,7 +16,7 @@ Num teste real do canal, foram **R$ 162,10 gastos para receber dois itens
 > campanha podem ver exigências diferentes. Leia sempre o que está na sua tela
 > antes de finalizar o pedido.
 
-## Os dois assuntos, separados
+## Os assuntos, separados
 
 - **É seguro comprar?** Entrega, prazo, qualidade e imposto estão em *Temu é
   confiável?*.
@@ -25,3 +25,5 @@ Num teste real do canal, foram **R$ 162,10 gastos para receber dois itens
 - **Onde está meu pedido?** Como achar o código de rastreio no Mercado Livre e
   acompanhar a entrega pelos Correios ou pela transportadora está em *Como rastrear
   compra no Mercado Livre*.
+- **Quer parar de pagar o Shopee VIP?** Onde fica o botão escondido e o que fazer se
+  der falha estão em *Como cancelar Shopee VIP*.
