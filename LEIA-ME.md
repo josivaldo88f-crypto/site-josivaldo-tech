@@ -112,8 +112,8 @@ YouTube. Mudar o título é jogar fora a palavra-chave que funciona.
 ### 4.2. Crie o arquivo
 
 Crie um `.md` novo em `conteudo/posts/`. O nome do arquivo não aparece no
-site — só serve para você se achar. Use um número na frente para manter a
-ordem (`11-codigo-tiktok.md`).
+site — só serve para você se achar. Use um número na frente para manter os
+arquivos em sequência (`11-codigo-tiktok.md`).
 
 Copie este modelo:
 
@@ -173,7 +173,7 @@ do frontmatter e ele é usado no lugar.
 | `titulo_curto` | não | nome curto na trilha de navegação no topo |
 | `slug` | não | endereço do post. Se faltar, sai do título |
 | `hub` | sim | `starlink`, `tiktok`, `tutoriais` ou `compras` |
-| `ordem` | não | posição na lista do hub (menor primeiro) |
+| `ordem` | não | desempate entre vídeos do mesmo dia (menor primeiro). A lista do hub segue a data em `publicado`, do mais novo para o mais antigo |
 | `video_id` | sim | o ID do vídeo no YouTube |
 | `publicado` | sim | `2026-11-18` ou `Nov 18, 2026` |
 | `duracao_segundos` | sim | duração do vídeo em segundos |

@@ -650,8 +650,10 @@ def gerar_post(site, post, por_slug):
 
 def gerar_hub(site, hub, posts, textos_hub):
     base = site["base_url"].rstrip("/")
+    # Vídeo mais novo primeiro; "ordem" só desempata vídeos do mesmo dia.
     do_hub = sorted([p for p in posts if p["hub"] == hub["slug"]],
                     key=lambda p: (p["ordem"], p["titulo"]))
+    do_hub.sort(key=lambda p: p["data"], reverse=True)
     intro = textos_hub.get(hub["slug"], "")
     if do_hub:
         lista = """
